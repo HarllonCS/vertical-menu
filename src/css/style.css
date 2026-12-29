@@ -3,4 +3,38 @@
 body {
     font-family: arial, sans-serif;
     font-family: 16pt;
+    background-color: whitesmoke;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+h1 {
+    display: inline-block;
+    margin: 30px 0 0 20px;
+}
+/* menu */
+#menu ul {
+    list-style-type: none;
+    margin: 20px 0 0 40px;
+    width: 250px;
+}
+/* menu links */
+#menu li a {
+    background: #f7b600 url(../img/arrow.png) no-repeat .5em center;
+    display: block;
+    padding: .5em 1.5em;
+    cursor: pointer;
+}
+#menu li a:hover {
+    padding-left: 2.5em;
+    background-color: #f99200;
+    color: white;
+    background-position-x: 1.5em;
+}
+#menu li a:active {
+    background-color: #885000;
+    color: white;
 }
